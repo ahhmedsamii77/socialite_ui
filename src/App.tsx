@@ -106,7 +106,6 @@ export default function App() {
   useEffect(() => {
     if (access_Token) {
       reconnectSocket(access_Token);
-
     } else {
       if (socket.connected) {
         socket.disconnect();
